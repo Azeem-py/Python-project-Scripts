@@ -1,5 +1,7 @@
 import cv2
 
+import utils.transport
+import utils.session
 #reading image
 image = cv2.imread("res/girl3.jpg")
 
